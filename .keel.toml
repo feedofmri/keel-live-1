@@ -1,0 +1,8 @@
+# Keel configuration (managed from the Keel dashboard; edits here are fine too).
+[keel]
+alpha = 0.20          # at most this share of auto-merged patches may be wrong
+models = ["muse-spark"]
+attacker = "muse-spark"
+test_command = "{python} -m pytest -q -p no:cacheprovider {tests} --junitxml={junit}"
+enable_auto_merge = false
+calibration = ".keel/calibration.json"   # without a calibration Keel never merges automatically
