@@ -14,7 +14,7 @@ def bulk_discount(quantity: int) -> float:
         raise ValueError("quantity cannot be negative")
     if quantity >= 50:
         return 15.0
-    if quantity >= 10:
+    if quantity > 10:
         return 5.0
     return 0.0
 
